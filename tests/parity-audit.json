@@ -22,14 +22,11 @@
       "method": "POST",
       "path": "/minimax/tasks",
       "parameters": [
-        "action",
-        "id",
         "ids",
         "limit",
         "offset",
         "created_at_min",
-        "created_at_max",
-        "confirm"
+        "created_at_max"
       ],
       "aliases": {},
       "schema_source": "openapi/d6cf922e-378b-4f83-8841-e911b597134a.json"
@@ -40,11 +37,6 @@
       "path": "/minimax/tasks",
       "parameters": [
         "id",
-        "ids",
-        "limit",
-        "offset",
-        "created_at_min",
-        "created_at_max",
         "confirm"
       ],
       "aliases": {},
@@ -79,6 +71,7 @@
   "mcp_scope": "minimax",
   "notes": [
     "Informational MCP model/action lists are represented by tool dropdowns and README capability tables.",
-    "GPT Image covers image-generation/editing/task capabilities of the broader OpenAI MCP; chat is supplied by ModelProviderDify."
+    "GPT Image covers image-generation/editing/task capabilities of the broader OpenAI MCP; chat is supplied by ModelProviderDify.",
+    "2026-12-02: List Tasks is fixed to retrieve_batch; Delete Task requires one ID and explicit confirmation. Content must include text and cannot mix frame inputs with reference media."
   ]
 }

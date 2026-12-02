@@ -62,9 +62,11 @@ Dify 只粘贴复制出的 Token 字符串，不加 `Bearer `、引号或截图�
 [{"type": "text", "text": "A teal cube slowly rotates on a cream tabletop, studio lighting, no text."}]
 ```
 
-**Content** 必须填写 JSON 数组，不能只填一句提示词；请完整复制下面的数组。本次已验证分辨率为 `768P`，不要选择 `480P`。本版未提供提示词增强/重新生成接口。
+**Content** 必须填写 JSON 数组，不能只填一句提示词；请完整复制下面的数组。每次请求都必须包含非空文本项。本次已验证分辨率为 `768P`，不要选择 `480P`。本版未提供提示词增强/重新生成接口。
 
 ![填写实际参数](https://raw.githubusercontent.com/AceDataCloud/MiniMaxDify/945e3af98e9e4f3b591d4e14d74fc1493369fec4/_assets/tutorial/03-configure.png)
+
+**List Tasks** 只读列出任务，使用 `retrieve_batch`。查询单个任务请用 **Retrieve Task**；删除请用 **Delete Task**，并填写一个任务 ID 和明确确认。旧工作流若用 List Tasks 的动作选择器查询或删除，请改用对应的专用工具。
 
 ## 5. 绑定同一个任务并等待结果
 

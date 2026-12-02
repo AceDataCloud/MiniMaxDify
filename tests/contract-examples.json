@@ -26,7 +26,7 @@
     "method": "POST",
     "path": "/minimax/tasks",
     "body": {
-      "action": "retrieve",
+      "action": "retrieve_batch",
       "limit": 2
     },
     "read_only": true
