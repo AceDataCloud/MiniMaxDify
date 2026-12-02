@@ -60,9 +60,11 @@ Select **MiniMax H3 Generate Video** and set these fields. Leave unmentioned opt
 [{"type": "text", "text": "A teal cube slowly rotates on a cream tabletop, studio lighting, no text."}]
 ```
 
-**Content** is a JSON array, not a plain prompt: paste the entire array below. This verified quickstart uses `768P`; do not choose `480P`. Prompt-enhancement/regenerate endpoints are not included in this release.
+**Content** is a JSON array, not a plain prompt: paste the entire array below. Every request must include a non-empty text item. This verified quickstart uses `768P`; do not choose `480P`. Prompt-enhancement/regenerate endpoints are not included in this release.
 
 ![Fill the generation or search parameters](https://raw.githubusercontent.com/AceDataCloud/MiniMaxDify/945e3af98e9e4f3b591d4e14d74fc1493369fec4/_assets/tutorial/03-configure.png)
+
+**List Tasks** is read-only and uses `retrieve_batch`. Use **Retrieve Task** for one task, and **Delete Task** only with one task ID and explicit confirmation. Workflows that used the old List Tasks action selector for retrieval or deletion must switch to the dedicated tool.
 
 ## 5. Wait for the same task and map the result
 
