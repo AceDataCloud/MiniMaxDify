@@ -1,14 +1,12 @@
-# MiniMax for Dify: step-by-step guide
+# MiniMax for Dify
 
-> **Version note:** This guide uses the current source package's display name. Older Marketplace versions and historical screenshots may show an earlier name. Check the publisher `acedatacloud` when installing.
-
-Generate a short video and retrieve its completed file. This guide takes you from your first API key to the result in a Dify Workflow. Screenshots use Dify CE 1.17.1 in English; later versions may move the same controls.
+Generate a short video and retrieve its completed file.
 
 [Read in Simplified Chinese](https://github.com/AceDataCloud/MiniMaxDify/blob/main/readme/README_zh_Hans.md) · [API and pricing](https://platform.acedata.cloud/models?utm_source=dify&utm_medium=referral&utm_campaign=evergreen)
 
-## 1. Install the correct plugin
+## 1. Install
 
-Open [MiniMax by acedatacloud](https://marketplace.dify.ai/plugin/acedatacloud/minimax) in Dify Marketplace. Check the author is **acedatacloud**, choose **Install**, and select your Dify workspace. In your Dify workspace, open **Integrations → Tools → Tool Plugin** and select **MiniMax**. Its card should say **From Marketplace**.
+Open [MiniMax](https://marketplace.dify.ai/plugin/acedatacloud/minimax) in Dify Marketplace, choose **Install**, and select your workspace. In Dify, open **Integrations → Tools → Tool Plugin → MiniMax**.
 
 If your Dify server cannot open Marketplace, ask its administrator to enable outbound access and plugin installation. The plugin needs HTTPS to `api.acedata.cloud`.
 
@@ -17,7 +15,7 @@ If your Dify server cannot open Marketplace, ask its administrator to enable out
 ## 2. Get an API key with the correct access
 
 1. Sign in at [Ace Data Cloud → Applications](https://platform.acedata.cloud/console/applications?utm_source=dify&utm_medium=referral&utm_campaign=evergreen).
-2. Find **General application**. Its API key can access multiple services your account is entitled to use. A service-specific key is limited to that service. For this tutorial, check **MiniMax H3** access and current pricing/balance before generating.
+2. Find **General application**. Its API key can access multiple services your account is entitled to use. A service-specific key is limited to that service. For this tutorial, check **MiniMax** access and current pricing/balance before generating.
 3. If the **General application** card shows no key, select **Create API Key** first. Then click the copy icon marked **1** below to reuse the selected key. To create a separate Dify key, click **Manage Keys** marked **2**, then **Create**.
 
 ![Copy an existing API key or open Manage Keys](https://raw.githubusercontent.com/AceDataCloud/MiniMaxDify/945e3af98e9e4f3b591d4e14d74fc1493369fec4/_assets/tutorial/get-api-key-en.png)
@@ -28,7 +26,7 @@ If your Dify server cannot open Marketplace, ask its administrator to enable out
 
 Copy only the token string. Do not add `Bearer `, quotation marks, or the screenshot's redacted characters. A platform management token (for example, a `platform-...` token) is not the generation API key this plugin expects. Confirm service access and a sufficient balance before the first run.
 
-## 3. Authorize MiniMax H3 in Dify
+## 3. Authorize MiniMax in Dify
 
 1. Open **Integrations → Tools → Tool Plugin → MiniMax**.
 2. Click **API Key Authorization Configuration**. If an authorization already exists, click **1 Authorization** first, then the configuration button.
