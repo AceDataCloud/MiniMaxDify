@@ -4,7 +4,9 @@
 
 Create MiniMax H3 videos from text or supported reference media and retrieve the completed video.
 
-[Simplified Chinese](README_zh_Hans.md) · [Service and pricing](https://platform.acedata.cloud/services/2add8a2a-3577-4a0f-8fd4-e08aaabe8290?utm_source=github&utm_medium=referral&utm_campaign=evergreen) · [Download workflow](https://raw.githubusercontent.com/AceDataCloud/MiniMaxDify/main/docs/quickstart.dify.yml)
+[Simplified Chinese](README_zh_Hans.md) · [Service and pricing](https://platform.acedata.cloud/services/2add8a2a-3577-4a0f-8fd4-e08aaabe8290?utm_source=github&utm_medium=referral&utm_campaign=evergreen)
+
+> **Generate your first video.** Install the plugin and configure your Ace API key. [Import the example workflow](https://raw.githubusercontent.com/AceDataCloud/MiniMaxDify/v0.1.2/docs/quickstart.dify.yml) in Studio, select your credential, and choose **Test Run**. Open the video link in `media_urls`. If the task is pending, look up the original `task_id`.
 
 ## 1. Install
 
@@ -122,8 +124,6 @@ Actual run example; your task ID and media URL will differ.
 | HTTP 429 | Wait, reduce concurrency and check service limits; do not enable automatic paid retries. |
 | Timeout / 5xx / failed task | Inspect the original task or request history before resubmitting. Contact support with task/trace ID, never your key. |
 | Media link will not load | Check the task is terminal and the returned link is accessible from the Dify server/browser. |
-
-[Download the ready-to-import workflow](https://github.com/AceDataCloud/MiniMaxDify/raw/refs/heads/main/docs/quickstart.dify.yml). Import it in Studio, then configure your own key; the file contains no credentials.
 
 ## Privacy, cost and support
 
