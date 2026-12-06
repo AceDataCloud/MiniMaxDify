@@ -1,12 +1,12 @@
-version: 0.0.7
+version: 0.0.8
 type: plugin
 author: acedatacloud
 name: minimax
 label:
-  en_US: MiniMax H3
-  zh_Hans: MiniMax H3
-  ja_JP: MiniMax H3
-  pt_BR: MiniMax H3
+  en_US: MiniMax
+  zh_Hans: MiniMax
+  ja_JP: MiniMax
+  pt_BR: MiniMax
 description:
   en_US: Use the Ace Data Cloud MiniMax H3 APIs in Dify workflows.
   zh_Hans: 在 Dify 工作流中使用 Ace Data Cloud MiniMax H3 API。
